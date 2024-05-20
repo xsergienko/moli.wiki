@@ -33,7 +33,9 @@
     figure
     subplot(2,1,1), hold on, grid on, box on
     xx = (data.X + M.dynamics.params.xs)';
-    
+ 
+TU SI VYKRESLIME
+
     plot(t,xx(1:end-1,1), 'LineWidth',2, 'color',"#0072BD");
     plot(t,xx(1:end-1,2), 'LineWidth',2, 'color',"#D95319");
     plot(t,xx(1:end-1,3), 'LineWidth',2, 'color',"#EDB120");
