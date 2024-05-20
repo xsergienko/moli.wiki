@@ -1,5 +1,11 @@
+# Moli toolbox
+
+## Vycistenei pamate
+
     clear all, close all, clc
     
+### inicializacia 
+
     M = Moli()
     M.getListOfModels();
     M.barListOfModels;
