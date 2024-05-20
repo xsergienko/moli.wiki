@@ -3,19 +3,29 @@
     M = Moli()
     M.getListOfModels();
     M.barListOfModels;
-    %%
+ 
+ TU SI DOPLNIM MOJ TEXT
+ 
     modelName = M.getName
-    %%
+ 
+ TU SI DOPLNIM MOJ TEXT
+ 
     M.getListOfModels(1)
-    %%
+ 
+ TU SI DOPLNIM MOJ TEXT
+ 
     M.getModel('Moli_inverted_pendulum')
     figure, M.ShowPicture()
-    %%
+ 
+ TU SI DOPLNIM MOJ TEXT
+ 
     M = Moli();
     M.getListOfModels();
     M.getModel('Moli_tanks');
     modelLTI = M.getMPTModel();
-    %%
+ 
+ TU SI DOPLNIM MOJ TEXT
+ 
     ctrl = MPCController(modelLTI,5);
     data = ctrl.simulate([1;1;1;1], 101);
     
