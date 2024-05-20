@@ -1,6 +1,6 @@
 # Moli toolbox
 
-[Stranka nasho ustavu](www.uiam.sk)
+[Stranka nasho ustavu](https://www.uiam.sk/)
 
 ## Vycistenei pamate
 
