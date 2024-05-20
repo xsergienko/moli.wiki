@@ -2,6 +2,9 @@
 
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
+Moj obrazok systemu![zasobnik kvapaliny](https://upload.wikimedia.org/wikipedia/commons/9/9d/Cryogenic_Liquid_Nitrogen_Tank.jpg)
+
+
 ## Vycistenei pamate
 
     clear all, close all, clc
