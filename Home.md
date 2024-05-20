@@ -61,7 +61,7 @@ TU SI VYKRESLIME
     for i = 1:2
         plot(t, M.dynamics.params.us(i) * ones(size(t)), '--', 'LineWidth',1.5)
     end
-legend('$u_1$', '$u_2$', '$u_1^s$', '$u_2^s$', 'Interpreter', 'latex',      'Location','best')
+    legend('$u_1$', '$u_2$', '$u_1^s$', '$u_2^s$', 'Interpreter', 'latex',      'Location','best')
     title('Inputs')
     xlabel('$t$ [s]','Interpreter', 'latex')
     ylabel('$u$ [m$^3$/s]','Interpreter', 'latex')
