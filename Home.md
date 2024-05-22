@@ -5,7 +5,7 @@
 ## Install Moli Toolbox
 
     Moli_install()
-By installing this function, you will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for your modeling needs.
+By installing this function, we will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for our modeling needs.
 ## Initialization
 
 ### Clearing the MATLAB Environment
@@ -55,25 +55,21 @@ By executing these lines of code, we obtained a table listing models with 3 or f
  
 By running this code, a visual representation of the chosen model will be rendered, providing a graphical illustration of the model.
 
- ### Filtering Models
+ ### MPC Controller Simulation: Efficient Code for System Control
 
     M = Moli();
     M.getListOfModels();
     M.getModel('Moli_tanks');
     modelLTI = M.getMPTModel();
- 
- TU SI DOPLNIM MOJ TEXT
- 
     ctrl = MPCController(modelLTI,5);
     data = ctrl.simulate([1;1;1;1], 101);
-    
+When we have chosen the desired model, we can prepare it using the MPT Toolbox, and finally use the MPC controller to regulate the system to a desired state. This requires only 6 lines of code.   
+
     Nsim = 101;t=0:1:Nsim-1;
     figure
     subplot(2,1,1), hold on, grid on, box on
     xx = (data.X + M.dynamics.params.xs)';
  
-TU SI VYKRESLIME
-
     plot(t,xx(1:end-1,1), 'LineWidth',2, 'color',"#0072BD");
     plot(t,xx(1:end-1,2), 'LineWidth',2, 'color',"#D95319");
     plot(t,xx(1:end-1,3), 'LineWidth',2, 'color',"#EDB120");
@@ -106,5 +102,5 @@ TU SI VYKRESLIME
     ylim([0, 1.2]);
     set(gca, 'fontsize', 14.5, 'ticklabelinterpreter', 'latex')
     
-    
+ The code creates a figure that illustrates the outcome achieved through the application of the MPC controller.
     
