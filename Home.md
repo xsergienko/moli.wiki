@@ -5,7 +5,7 @@
 ## Install Moli Toolbox
 
     Moli_install()
-By installing this function, you will be able to access and utilize the various models and functions provided by the Moli Toolbox for your modeling needs.
+By installing this function, you will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for your modeling needs.
 ## Initialization
 
 ### Clearing the MATLAB Environment
@@ -19,13 +19,15 @@ Firstly, let's clear the MATLAB workspace, close all figures, and clear the comm
 The provided code instantiates an object 'M' of the class 'Moli'. 
 
 ## Moli's Methods
-### Creating a Moli Object 
+### Moli Models List
+ 
     M.getListOfModels();
 Implement the getListOfModels method to scan the ModelLibrary directory and list the available models.
 
-
     M.barListOfModels;
  
+Implement the barListOfModels method to create a bar chart showing the numbers of states, inputs, outputs with the corresponding number of models.  
+
  TU SI DOPLNIM MOJ TEXT
  
     modelName = M.getName
