@@ -36,10 +36,10 @@ The getName method returns the string 'Moli model' as the name of the model.
 This method enables filtering based on states, inputs, and outputs.
 
 Suppose we want to select a model with 2 outputs and 1 input. For these purposes, we choose outputs, and as you can see, output filtering is started. Then, there are 5 filtering options. As mentioned, we want a model with 2 outputs. So the third option is suitable for our needs. We will then enter 2. Thus, we got a table with models that have 2 outputs. Now, we have 4 new options.
-If we choose the first option, we will go back a step and be able to choose a different number of outputs.
-If we choose the second option, we will return to the beginning, allowing us to choose what exactly we want to filter (states, inputs, or outputs).
-The third option starts another round of filtering, which will be our case.
-The fourth option will allow us to complete the filtering process.
+*If we choose the first option, we will go back a step and be able to choose a different number of outputs.
+*If we choose the second option, we will return to the beginning, allowing us to choose what exactly we want to filter (states, inputs, or outputs).
+*The third option starts new round of filtering, which will be our case.
+*The fourth option will allow us to complete the filtering process.
 
 This time, we can filter states and inputs. We will select inputs. Then, we will choose the third option again and enter 1.
 Finally, we received a model that meets our criteria.
