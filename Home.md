@@ -8,10 +8,12 @@
 
 By installing this function, you will be able to access and utilize the various models and functions provided by the Moli Toolbox for your modeling needs.
 
-## Vycistenei pamate
+## Clearing the MATLAB Environment
 
     clear all, close all, clc
     
+Firstly, let's clear the MATLAB workspace, close all figures, and clear the command window.
+
 ### inicializacia 
 
     M = Moli()
