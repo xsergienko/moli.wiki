@@ -2,6 +2,11 @@
 
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
+## Install MOLI Toolbox
+
+    Moli_install()
+
+
 
 
 ## Vycistenei pamate
