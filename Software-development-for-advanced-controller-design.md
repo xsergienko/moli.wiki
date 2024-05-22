@@ -1,5 +1,5 @@
 # Moli toolbox
-
+Interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our presentation, which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
 ## Install Moli Toolbox
