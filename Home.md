@@ -2,12 +2,11 @@
 
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
-## Install MOLI Toolbox
+## Install Moli Toolbox
 
     Moli_install()
 
-
-
+By installing this function, you will be able to access and utilize the various models and functions provided by the Moli Toolbox for your modeling needs.
 
 ## Vycistenei pamate
 
