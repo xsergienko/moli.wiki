@@ -1,4 +1,6 @@
 # Moli toolbox
+A team from the Slovak University of Technology, consisting of Dr. Juraj Holaza, Assoc. Prof. Juraj Oravec, and Bc. Sofiia Serhiienko, is working on developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
+
 Interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our presentation, which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
