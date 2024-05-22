@@ -1,13 +1,15 @@
 # Moli toolbox
-A team from the Slovak University of Technology, consisting of Dr. Juraj Holaza, Assoc. Prof. Juraj Oravec, and Bc. Sofiia Serhiienko, is working on developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
+A team from the Slovak University of Technology, consisting of Dr. Juraj Holaza, Assoc. Prof. Juraj Oravec, and Bc. Sofiia Serhiienko, is currently developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
 
-Interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our presentation, which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
+Are you interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our presentation, which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
+
 [Stranka nasho ustavu](https://www.uiam.sk/)
 
 ## Install Moli Toolbox
 
     Moli_install()
-By installing this function, we will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for our modeling needs.
+By installing this function, you will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for your modeling needs.
+
 ## Initialization
 
 ### Clearing the MATLAB Environment
@@ -38,18 +40,19 @@ The getName method returns the string 'Moli model' as the name of the model.
     M.getListOfModels(1)
 This method enables filtering based on states, inputs, and outputs.
 
-Suppose we want to select a model with 2 outputs and 1 input. For these purposes, we choose outputs, and as you can see, output filtering is started. Then, there are 5 filtering options. As mentioned, we want a model with 2 outputs. So the third option is suitable for our needs. We will then enter 2. Thus, we got a table with models that have 2 outputs. Now, we have 4 new options.
-* If we choose the first option, we will go back a step and be able to choose a different number of outputs.
-* If we choose the second option, we will return to the beginning, allowing us to choose what exactly we want to filter (states, inputs, or outputs).
-* The third option starts new round of filtering, which will be our case.
-* The fourth option will allow us to complete the filtering process.
+Suppose you want to select a model with 2 outputs and 1 input. For these purposes, you choose outputs, and as you can see, output filtering is started. Then, there are 5 filtering options. As mentioned, you want a model with 2 outputs. So the third option is suitable for your needs. You will then enter 2. Thus, you get a table with models that have 2 outputs. Now, you have 4 new options.
 
-This time, we can filter states and inputs. We will select inputs. Then, we will choose the third option again and enter 1.
-Finally, we received a model that meets our criteria.
+* If you choose the first option, you will go back a step and be able to choose a different number of outputs.
+* If you choose the second option, you will return to the beginning, allowing you to choose what exactly you want to filter (states, inputs, or outputs).
+* The third option starts a new round of filtering, which will be your case.
+* The fourth option will allow you to complete the filtering process.
+
+This time, you can filter states and inputs. You will select inputs. Then, you will choose the third option again and enter 1. Finally, you receive a model that meets your criteria.
+
 #### Quick Selection
     T=M.getListOfModels();
     disp(T(T.Number_of_states_nx <=3, :));
-By executing these lines of code, we obtained a table listing models with 3 or fewer states. Similarly, you can quickly filter models based on a different number of states, inputs, or outputs.
+By executing these lines of code, you obtain a table listing models with 3 or fewer states. Similarly, you can quickly filter models based on a different number of states, inputs, or outputs.
  
 ### Visual Representation of the Model 
     M.getModel('Moli_inverted_pendulum')
@@ -65,7 +68,8 @@ By running this code, a visual representation of the chosen model will be render
     modelLTI = M.getMPTModel();
     ctrl = MPCController(modelLTI,5);
     data = ctrl.simulate([1;1;1;1], 101);
-When we have chosen the desired model, we can prepare it using the MPT Toolbox, and finally use the MPC controller to regulate the system to a desired state. This requires only 6 lines of code.   
+
+When you have chosen the desired model, you can prepare it using the MPT Toolbox and finally use the MPC controller to regulate the system to a desired state. This requires only 6 lines of code.
 
     Nsim = 101;t=0:1:Nsim-1;
     figure
