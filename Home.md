@@ -7,8 +7,9 @@
     Moli_install()
 
 By installing this function, you will be able to access and utilize the various models and functions provided by the Moli Toolbox for your modeling needs.
+## Initialization
 
-## Clearing the MATLAB Environment
+### Clearing the MATLAB Environment
 
     clear all, close all, clc
     
