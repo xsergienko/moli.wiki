@@ -28,9 +28,10 @@ Implement the getListOfModels method to scan the ModelLibrary directory and list
  
 Implement the barListOfModels method to create a bar chart showing the numbers of states, inputs, outputs with the corresponding number of models.  
 
- TU SI DOPLNIM MOJ TEXT
- 
+### Getting the Model Name 
     modelName = M.getName
+The getName method returns the string 'Moli model' as the name of the model.
+
  
  TU SI DOPLNIM MOJ TEXT
  
