@@ -32,7 +32,7 @@ Implement the barListOfModels method to create a bar chart showing the numbers o
 The getName method returns the string 'Moli model' as the name of the model.
 
 ### Filtering Models
-#### A Step-by-Step Guide to Filtering States, Inputs and Outputs 
+#### Step-by-Step Guide to Filtering States, Inputs and Outputs 
     M.getListOfModels(1)
 This method enables filtering based on states, inputs, and outputs.
 
