@@ -32,7 +32,7 @@ Implement the barListOfModels method to create a bar chart showing the numbers o
 The getName method returns the string 'Moli model' as the name of the model.
 
 ### Filtering Models
-#### Using a Model Filter  
+#### A Step-by-Step Guide to Filtering States, Inputs and Outputs 
     M.getListOfModels(1)
 This method enables filtering based on states, inputs, and outputs.
 
@@ -44,14 +44,19 @@ Suppose we want to select a model with 2 outputs and 1 input. For these purposes
 
 This time, we can filter states and inputs. We will select inputs. Then, we will choose the third option again and enter 1.
 Finally, we received a model that meets our criteria.
+#### Quick Selection
+    T=M.getListOfModels();
+    disp(T(T.Number_of_states_nx <=3, :));
+By executing these lines of code, we obtained a table listing models with 3 or fewer states. Similarly, you can quickly filter models based on a different number of states, inputs, or outputs.
  
- TU SI DOPLNIM MOJ TEXT
- 
+### Visual Representation of the Model 
     M.getModel('Moli_inverted_pendulum')
     figure, M.ShowPicture()
  
- TU SI DOPLNIM MOJ TEXT
- 
+By running this code, a visual representation of the chosen model will be rendered, providing a graphical illustration of the model.
+
+ ### Filtering Models
+
     M = Moli();
     M.getListOfModels();
     M.getModel('Moli_tanks');
