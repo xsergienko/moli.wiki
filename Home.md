@@ -15,9 +15,14 @@ By installing this function, you will be able to access and utilize the various 
     
 Firstly, let's clear the MATLAB workspace, close all figures, and clear the command window.
 
-### inicializacia 
+### Creating a Moli Object 
 
     M = Moli()
+The provided code instantiates an object 'M' of the class 'Moli'. 
+
+
+
+### Creating a Moli Object 
     M.getListOfModels();
     M.barListOfModels;
  
