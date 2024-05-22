@@ -3,8 +3,6 @@ A team from the Slovak University of Technology, consisting of Dr. Juraj Holaza,
 
 Are you interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our [presentation](https://github.com/xsergienko/moli/blob/main/wiki_images/Moli_presentation.pdf), which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
 
-[Stranka nasho ustavu](https://www.uiam.sk/)
-
 ## Install Moli Toolbox
 
     Moli_install()
