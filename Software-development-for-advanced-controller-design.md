@@ -11,9 +11,18 @@ Are you interested in exploring the capabilities of Moli, our innovative modelin
 
 ***
 ## Install Moli Toolbox
+1.Download the entire repository and save it to your PC.
 
+2.Launch MATLAB and navigate to the folder containing Moli.
+
+3.Install the toolbox by running the 'Moli_install()' function, which allows you to access and utilize the various mathematical models and functions provided by the Moli Toolbox for your modeling needs. 
+     
     Moli_install()
-By installing this function, you will be able to access and utilize the various mathematical models and functions provided by the Moli Toolbox for your modeling needs.
+
+4.Note that 'Moli_install()' must be run each time MATLAB is started, or you can configure it to run in 'startup.m'. Here is the code to include in 'startup.m':
+
+    tbxmanager restorepath
+    addpath(genpath('C:\Users\User\Documents\MATLAB\Toolbox\Moli'))  % Replace with your folder path
 
 ## Initialization
 
