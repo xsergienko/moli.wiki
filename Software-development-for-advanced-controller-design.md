@@ -2,8 +2,12 @@
 A team from the Slovak University of Technology, consisting of [Ing. Juraj Holaza, PhD.](https://www.uiam.sk/~holaza/), [doc. Ing. Juraj Oravec, PhD.](https://www.uiam.sk/~oravec/), and Bc. Sofiia Serhiienko, is currently developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20010120.png)
 
-Are you interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our [presentation](https://github.com/xsergienko/moli/blob/main/wiki_images/Moli_presentation.pdf), which showcases how this innovative tool can optimize your workflow and enhance your efficiency.
-![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20095939.png)
+Are you interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our [presentation](https://github.com/xsergienko/moli/blob/main/wiki_images/Moli_presentation.pdf), which showcases how this innovative tool can optimize your workflow and enhance your efficiency. 
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20100659.png)
+
+***
+
+***
 ## Install Moli Toolbox
 
     Moli_install()
@@ -29,7 +33,7 @@ Implement the getListOfModels method to scan the ModelLibrary directory and list
 
     M.barListOfModels;
 Implement the barListOfModels method to create a bar chart showing the numbers of states, inputs, outputs with the corresponding number of models.  
-
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20102034.png)
 ### Getting the Model Name 
     modelName = M.getName
 The getName method returns the string 'Moli model' as the name of the model.
@@ -58,7 +62,7 @@ By executing these lines of code, you obtain a table listing models with 3 or fe
     figure, M.ShowPicture()
  
 By running this code, a visual representation of the chosen model will be rendered, providing a graphical illustration of the model.
-
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20101750.png)
  ### MPC Controller Simulation: Efficient Code for System Control
 
     M = Moli();
