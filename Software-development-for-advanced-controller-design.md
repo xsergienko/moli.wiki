@@ -7,7 +7,7 @@ Are you interested in exploring the capabilities of Moli, our innovative modelin
 
 ***
 Unlocking the Power of MOLI: A Comprehensive List of Methods
-
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20193728.png)
 
 ***
 ## Install Moli Toolbox
