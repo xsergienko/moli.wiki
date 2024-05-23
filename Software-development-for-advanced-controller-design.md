@@ -6,7 +6,7 @@ Are you interested in exploring the capabilities of Moli, our innovative modelin
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20100659.png)
 
 ***
-Unlocking the Power of MOLI: A Comprehensive List of Methods
+Unlocking the Power of Moli: A Comprehensive List of Methods
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20193728.png)
 
 ***
