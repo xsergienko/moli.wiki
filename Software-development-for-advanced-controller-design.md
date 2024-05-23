@@ -1,5 +1,5 @@
 # Moli toolbox
-A team from the Slovak University of Technology, consisting of [Ing. Juraj Holaza, PhD.](https://www.uiam.sk/~holaza/), [doc. Ing. Juraj Oravec, PhD.](https://www.uiam.sk/~oravec/), and Bc. Sofiia Serhiienko, is currently developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
+A team from the Slovak University of Technology, consisting of [Ing. Juraj Holaza, PhD.](https://www.uiam.sk/~holaza/), [doc. Ing. Juraj Oravec, PhD.](https://www.uiam.sk/~oravec/) and Bc. Sofiia Serhiienko, is currently developing a compact software package that will provide users with a selection of mathematical models for advanced process control applications. 
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20010120.png)
 
 Are you interested in exploring the capabilities of Moli, our innovative modeling toolbox? We invite you to review our [presentation](https://github.com/xsergienko/moli/blob/main/wiki_images/Moli_presentation.pdf), which showcases how this innovative tool can optimize your workflow and enhance your efficiency. 
@@ -30,6 +30,7 @@ The provided code instantiates an object 'M' of the class 'Moli'.
  
     M.getListOfModels();
 Implement the getListOfModels method to scan the ModelLibrary directory and list the available models.
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20102944.png)
 
     M.barListOfModels;
 Implement the barListOfModels method to create a bar chart showing the numbers of states, inputs, outputs with the corresponding number of models.  
@@ -43,15 +44,25 @@ The getName method returns the string 'Moli model' as the name of the model.
     M.getListOfModels(1)
 This method enables filtering based on states, inputs, and outputs.
 
-Suppose you want to select a model with 2 outputs and 1 input. For these purposes, you choose outputs, and as you can see, output filtering is started. Then, there are 5 filtering options. As mentioned, you want a model with 2 outputs. So the third option is suitable for your needs. You will then enter 2. Thus, you get a table with models that have 2 outputs. Now, you have 4 new options.
+Suppose you want to select a model with 2 outputs and 1 input. For these purposes, you choose outputs, and as you can see, output filtering is started.
+
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20110934.png)
+Then, there are 5 filtering options. As mentioned, you want a model with 2 outputs. So the third option is suitable for your needs. You will then enter 2. Thus, you get a table with models that have 2 outputs.
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20110952.png)
+
+ Now, you have 4 new options.
 
 * If you choose the first option, you will go back a step and be able to choose a different number of outputs.
 * If you choose the second option, you will return to the beginning, allowing you to choose what exactly you want to filter (states, inputs, or outputs).
 * The third option starts a new round of filtering, which will be your case.
 * The fourth option will allow you to complete the filtering process.
 
-This time, you can filter states and inputs. You will select inputs. Then, you will choose the third option again and enter 1. Finally, you receive a model that meets your criteria.
+This time, you can filter states and inputs. You will select inputs. Then, you will choose the third option again and enter 1.
 
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20111305.png)
+ Finally, you receive a model that meets your criteria.
+
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20111322.png)
 #### Quick Selection
     T=M.getListOfModels();
     disp(T(T.Number_of_states_nx <=3, :));
@@ -113,3 +124,8 @@ When you have chosen the desired model, you can prepare it using the MPT Toolbox
     
  The code creates a figure that illustrates the outcome achieved through the application of the MPC controller.
     
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20103404.png)
+
+Our toolbox's code will be available soon. If you can't wait to get your hands on it, scan the QR code to leave your contact information and we'll be in touch as soon as possible.
+
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20103712.png)
