@@ -89,7 +89,7 @@ By running this code, a visual representation of the chosen model will be render
 
     M = Moli();
     M.getListOfModels();
-    M.getModel('Moli_tanks');
+    M.getModel('Moli_4_tanks');
     modelLTI = M.getMPTModel();
     ctrl = MPCController(modelLTI,5);
     data = ctrl.simulate([1;1;1;1], 101);
