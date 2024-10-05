@@ -41,7 +41,7 @@ The provided code instantiates an object 'M' of the class 'Moli'.
  
     M.getListOfModels();
 Implement the getListOfModels method to scan the ModelLibrary directory and list the available models.
-![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20102944.png)
+![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-10-05%20130448.png)
 
     M.barListOfModels;
 Implement the barListOfModels method to create a bar chart showing the numbers of states, inputs, outputs with the corresponding number of models.  
