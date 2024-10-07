@@ -21,7 +21,6 @@ Are you interested in exploring the capabilities of Moli, our innovative modelin
 
 4.Note that 'Moli_install()' must be run each time MATLAB is started, or you can configure it to run in 'startup.m'. Here is the code to include in 'startup.m':
 
-    tbxmanager restorepath
     addpath(genpath('C:\Users\User\Documents\MATLAB\Toolbox\Moli'))  % Replace with your folder path
 
 ## Initialization
