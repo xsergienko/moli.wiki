@@ -136,6 +136,6 @@ When you have chosen the desired model, you can prepare it using the MPT Toolbox
     
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20103404.png)
 
-Our toolbox's code will be available soon. If you can't wait to get your hands on it, scan the QR code to leave your contact information and we'll be in touch as soon as possible.
+If you have any questions regarding the toolbox, please do not hesitate to contact us. We will be happy to assist you.
 
 ![](https://github.com/xsergienko/moli/blob/main/wiki_images/Screenshot%202024-05-23%20103712.png)
